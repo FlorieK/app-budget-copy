@@ -1,0 +1,124 @@
+/* ========================================
+   Input Component Styles
+   ======================================== */
+
+.input {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  width: 100%;
+}
+
+/* === Label === */
+.input__label {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-primary);
+  display: block;
+}
+
+.input__required {
+  color: var(--color-danger);
+  margin-left: var(--spacing-xs);
+}
+
+/* === Wrapper === */
+.input__wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* === Icon === */
+.input__icon {
+  position: absolute;
+  left: var(--spacing-md);
+  color: var(--color-text-tertiary);
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+}
+
+/* === Field === */
+.input__field {
+  width: 100%;
+  padding: var(--spacing-sm) var(--spacing-md);
+  font-size: var(--font-size-base);
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-primary);
+  border: 1px solid var(--color-border-medium);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-base);
+  outline: none;
+}
+
+.input__field--with-icon {
+  padding-left: calc(var(--spacing-xl) + var(--spacing-md));
+}
+
+.input__field:hover:not(:disabled) {
+  border-color: var(--color-primary-300);
+}
+
+.input__field:focus {
+  border-color: var(--color-primary-500);
+  box-shadow: 0 0 0 3px var(--color-primary-100);
+}
+
+.input__field:disabled {
+  background-color: var(--color-bg-tertiary);
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.input__field::placeholder {
+  color: var(--color-text-disabled);
+}
+
+/* === Erreur === */
+.input__field--error {
+  border-color: var(--color-danger);
+}
+
+.input__field--error:focus {
+  border-color: var(--color-danger);
+  box-shadow: 0 0 0 3px var(--color-danger-light);
+}
+
+.input__error-message {
+  font-size: var(--font-size-sm);
+  color: var(--color-danger);
+  margin: 0;
+}
+
+/* === Helper Text === */
+.input__helper-text {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-tertiary);
+  margin: 0;
+}
+
+/* === Types spéciaux === */
+input[type="date"].input__field,
+input[type="time"].input__field,
+input[type="datetime-local"].input__field {
+  cursor: pointer;
+}
+
+input[type="number"].input__field::-webkit-inner-spin-button,
+input[type="number"].input__field::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"].input__field {
+  -moz-appearance: textfield;
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+  .input__field {
+    font-size: var(--font-size-base);
+    padding: var(--spacing-md);
+  }
+}

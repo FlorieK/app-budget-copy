@@ -1,0 +1,76 @@
+<<<<<<< HEAD
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build
+dist/
+build/
+=======
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# Testing
+/coverage
+
+# Production
+/dist
+/build
+>>>>>>> 18b54f6 (✨ Initial commit - Frontend React)
+
+# Environment
+.env
+.env.local
+<<<<<<< HEAD
+.env.*.local
+=======
+.env.development.local
+.env.test.local
+.env.production.local
+>>>>>>> 18b54f6 (✨ Initial commit - Frontend React)
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+<<<<<<< HEAD
+*~
+=======
+>>>>>>> 18b54f6 (✨ Initial commit - Frontend React)
+
+# OS
+.DS_Store
+Thumbs.db
+
+<<<<<<< HEAD
+# Database
+*.db
+*.sqlite
+*.sqlite3
+data/
+
+# Logs
+logs/
+*.log
+
+# Tests
+coverage/
+.nyc_output/
+
+# Temporary
+tmp/
+temp/
+=======
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Misc
+.cache/
+>>>>>>> 18b54f6 (✨ Initial commit - Frontend React)

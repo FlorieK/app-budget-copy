@@ -1,0 +1,102 @@
+/* ========================================
+   Auth Pages Styles (Login & Register)
+   ======================================== */
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--color-secondary-600) 0%, var(--color-primary-500) 100%);
+  padding: var(--spacing-lg);
+}
+
+.auth-page__container {
+  width: 100%;
+  max-width: 450px;
+}
+
+.auth-page__card {
+  background-color: var(--color-bg-primary);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-xl);
+  padding: var(--spacing-2xl);
+  animation: slideUp 0.4s ease-out;
+}
+
+/* Header */
+.auth-page__header {
+  text-align: center;
+  margin-bottom: var(--spacing-xl);
+}
+
+.auth-page__logo {
+  font-size: 64px;
+  margin-bottom: var(--spacing-md);
+  animation: fadeIn 0.6s ease-out;
+}
+
+.auth-page__title {
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  margin-bottom: var(--spacing-sm);
+}
+
+.auth-page__subtitle {
+  font-size: var(--font-size-base);
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+/* Form */
+.auth-page__form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-xl);
+}
+
+/* Footer */
+.auth-page__footer {
+  text-align: center;
+  padding-top: var(--spacing-lg);
+  border-top: 1px solid var(--color-border-light);
+}
+
+.auth-page__footer-text {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.auth-page__link {
+  color: var(--color-primary-500);
+  font-weight: var(--font-weight-semibold);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.auth-page__link:hover {
+  color: var(--color-primary-600);
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .auth-page {
+    padding: var(--spacing-md);
+  }
+
+  .auth-page__card {
+    padding: var(--spacing-xl);
+  }
+
+  .auth-page__logo {
+    font-size: 48px;
+  }
+
+  .auth-page__title {
+    font-size: var(--font-size-2xl);
+  }
+}
