@@ -152,4 +152,4 @@ MIT
 
 ## 👨‍💻 Auteur
 
-Votre Nom - Budget Familial App
+Auxane - Budget Familial App
